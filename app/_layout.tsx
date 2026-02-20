@@ -7,7 +7,7 @@ export default function RootLayout() {
     "appFont": require("../assets/fonts/Roboto_Condensed-Regular.ttf"),
     "appFontBold": require("../assets/fonts/Roboto_SemiCondensed-Bold.ttf"),
     "appFontItalic": require("../assets/fonts/Roboto_SemiCondensed-Italic.ttf"),
-    "appFontBoldItalic": require("../assets/fonts/Roboto_SemiCondensed-Medium.ttf"),
+    "appFontBoldItalic": require("../assets/fonts/Roboto_Condensed-Medium.ttf"),
   });
 
   if (!fontsLoaded) {
